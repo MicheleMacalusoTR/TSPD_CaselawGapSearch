@@ -1,0 +1,67 @@
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csprojAssemblyReference.cache
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Form1.resources
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Properties.Resources.resources
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.GenerateResource.cache
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CoreCompileInputs.cache
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.config
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\bin\x64\Debug\oracle.dataaccess.dll
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\Downloads\TSPD_CaselawGapSearch-main\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CopyComplete
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.config
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\oracle.dataaccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\bin\x64\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csprojAssemblyReference.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Form1.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Properties.Resources.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.GenerateResource.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CoreCompileInputs.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CopyComplete
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - NEW 2025-09 ORACLE\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.config
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\oracle.dataaccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\bin\x64\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csprojAssemblyReference.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Form1.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Properties.Resources.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.GenerateResource.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CoreCompileInputs.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CopyComplete
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.18 NEW fix canlii files\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.config
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\CaselawGapSearch.pdb
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\oracle.dataaccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\bin\x64\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csprojAssemblyReference.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Form1.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.Properties.Resources.resources
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.GenerateResource.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CoreCompileInputs.cache
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe.manifest
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.application
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.csproj.CopyComplete
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.exe
+C:\Users\3900675\OneDrive - Thomson Reuters Incorporated\Dev\AppDev\Projects\TSPD_CaselawGapSearch-main - 0.9.19 NEW - add CanLII as neutral cite\CaselawGapSearch\obj\x64\Debug\CaselawGapSearch.pdb
